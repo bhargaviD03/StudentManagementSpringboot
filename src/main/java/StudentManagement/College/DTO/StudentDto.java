@@ -16,6 +16,15 @@ public class StudentDto {
         this.department = department;
     }
 
+    public StudentDto(int serialno, String id, String name, byte age, String email, String department) {
+        this.serialno = serialno;
+        this.id = id;
+        this.name = name;
+        this.age = age;
+        this.email = email;
+        this.department = department;
+    }
+
     public StudentDto() {
     }
 
@@ -66,4 +75,5 @@ public class StudentDto {
     public void setDepartment(String department) {
         this.department = department;
     }
+
 }

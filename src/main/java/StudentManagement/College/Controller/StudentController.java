@@ -13,8 +13,10 @@ public class StudentController {
 
     @Autowired
     private StudentService studentService;
+
     @PostMapping("/Register")
-    public String RegisterLogic(@RequestBody StudentDto studentDto){
+    public String StudentRegisterLogic(@RequestBody StudentDto studentDto){
+
         return studentService.RegisterLogic(studentDto);
     }
 
