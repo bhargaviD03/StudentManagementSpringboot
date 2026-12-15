@@ -8,12 +8,12 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @CrossOrigin // to connect frontend url to backend
-@RequestMapping("/api") //
+@RequestMapping("/admin") //
 public class StudentController {
 
     @Autowired
     private StudentService studentService;
-    @PostMapping("/register")
+    @PostMapping("/Register")
     public String RegisterLogic(@RequestBody StudentDto studentDto){
         return studentService.RegisterLogic(studentDto);
     }
