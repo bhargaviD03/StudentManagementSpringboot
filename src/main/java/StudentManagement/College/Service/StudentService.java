@@ -16,5 +16,6 @@ public class StudentService {
 
         studentRepository.save(savedata);
         return "Data Stored Successfully";
+
     }
 }
