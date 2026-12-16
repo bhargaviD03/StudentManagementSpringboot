@@ -7,6 +7,8 @@ import StudentManagement.College.Repository.Studentrepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+
 @Service
 public class Studentservice {
 
@@ -24,4 +26,9 @@ public class Studentservice {
         repository.save(register);
         return "Student Registered Successfully";
     }
+
+    public List<Studententity> getAllStudents(){
+        return repository.findAll();
+    }
+
 }
