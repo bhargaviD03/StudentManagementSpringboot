@@ -3,24 +3,20 @@ import { useState } from 'react';
 import './StudentRegister.css';
 import axios from 'axios';
 export default function StudentRegister() {
-    const [studentid, setStudentid] = useState("");
-    const [studentpassword, setStudentpassword] = useState("");
-    const [studentdepartment, setStudentdepartment] = useState("");
-    const[studentemail,setStudentemail]=useState("");
-    const[studentname,setStudentname]=useState("");
-    const[studentage,setStudentage]=useState("");
+    const [id, setid] = useState("");
+    const[name,setname]=useState("");
+    const [password, setpassword] = useState("");
+    const [department, setdepartment] = useState("");
 
     const registerhandler = async (e) => {
 
         e.preventDefault();
         try {
-            const response = await axios.post('http://localhost:8080/admin/Register', {
-                studentid,
-                studentname,
-                studentage,
-                studentpassword,
-                studentdepartment,
-                studentemail
+            const response = await axios.post('http://localhost:8080/api/register', {
+                id,
+                name,
+                password,
+                department
             });
             console.log(response.data);
             const result = await response.data;
@@ -37,19 +33,24 @@ export default function StudentRegister() {
             <input className='input-field'
                 type="text"
         placeholder="Student ID"
-        onChange={(e) => setStudentid(e.target.value)}
+        onChange={(e) => setid(e.target.value)}
       />
+            <input className='input-field'
+                   type="text"
+                   placeholder="Name"
+                   onChange={(e) => setname(e.target.value)}
+            />
       <input className='input-field'
         type="password"
         placeholder="Password"
-        onChange={(e) => setStudentpassword(e.target.value)}
+        onChange={(e) => setpassword(e.target.value)}
       />
       <input className='input-field'
         type="text"
         placeholder="Department"
-        onChange={(e) => setStudentdepartment(e.target.value)}
+        onChange={(e) => setdepartment(e.target.value)}
       />
-      <button type="submit" onClick={registerhandler}>Register</button>
+      <button type="submit">Register</button>
     </form>
   )
 }

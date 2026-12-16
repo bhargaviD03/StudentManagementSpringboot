@@ -5,8 +5,8 @@ function App() {
  
   return (
     <>
-      {/* <StudentRegister /> */}
-      <StudentLogin />
+       <StudentRegister />
+      {/*<StudentLogin />*/}
     </>
   )
 }
