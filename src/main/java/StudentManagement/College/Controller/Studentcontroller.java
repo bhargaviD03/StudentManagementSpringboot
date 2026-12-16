@@ -25,4 +25,9 @@ public class Studentcontroller {
     public List<Studententity> AllStudents(){
         return service.getAllStudents();
     }
+
+    @GetMapping("/id")
+    public List<Studententity> studentId(){
+        return service.getStudentById();
+    }
 }

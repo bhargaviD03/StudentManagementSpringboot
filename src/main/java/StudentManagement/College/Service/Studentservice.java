@@ -31,4 +31,8 @@ public class Studentservice {
         return repository.findAll();
     }
 
+    public List<Studententity> getStudentById(){
+        return repository.findAllById();
+    }
+
 }
