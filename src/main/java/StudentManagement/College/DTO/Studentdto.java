@@ -1,31 +1,21 @@
 package StudentManagement.College.DTO;
 
-public class StudentDto {
+public class Studentdto {
     private int serialno;
     private String id;
     private String name;
-    private byte age;
-    private String email;
     private String department;
+    private String password;
 
-    public StudentDto(String id, String name, byte age, String email, String department) {
-        this.id = id;
-        this.name = name;
-        this.age = age;
-        this.email = email;
-        this.department = department;
+    public Studentdto() {
     }
 
-    public StudentDto(int serialno, String id, String name, byte age, String email, String department) {
+    public Studentdto(int serialno, String id, String name, String department, String password) {
         this.serialno = serialno;
         this.id = id;
         this.name = name;
-        this.age = age;
-        this.email = email;
         this.department = department;
-    }
-
-    public StudentDto() {
+        this.password = password;
     }
 
     public int getSerialno() {
@@ -52,22 +42,6 @@ public class StudentDto {
         this.name = name;
     }
 
-    public byte getAge() {
-        return age;
-    }
-
-    public void setAge(byte age) {
-        this.age = age;
-    }
-
-    public String getEmail() {
-        return email;
-    }
-
-    public void setEmail(String email) {
-        this.email = email;
-    }
-
     public String getDepartment() {
         return department;
     }
@@ -76,4 +50,11 @@ public class StudentDto {
         this.department = department;
     }
 
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
 }

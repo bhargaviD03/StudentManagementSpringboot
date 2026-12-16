@@ -1,30 +1,28 @@
 package StudentManagement.College.Entity;
 
+
 import jakarta.persistence.*;
 
 @Entity
-@Table(name="student")
-public class StudentEntity {
-
+@Table(name="Students")
+public class Studententity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int serialno;
     private String id;
     private String name;
-    private byte age;
-    @Column(nullable = false,unique = true,name = "email")
-    private String email;
     private String department;
+    private String password;
 
-    public StudentEntity() {
+    public Studententity() {
     }
 
-    public StudentEntity( String id, String name, byte age, String email, String department) {
+    public Studententity(int serialno, String id, String name, String department, String password) {
+        this.serialno = serialno;
         this.id = id;
         this.name = name;
-        this.age = age;
-        this.email = email;
         this.department = department;
+        this.password = password;
     }
 
     public int getSerialno() {
@@ -51,22 +49,6 @@ public class StudentEntity {
         this.name = name;
     }
 
-    public byte getAge() {
-        return age;
-    }
-
-    public void setAge(byte age) {
-        this.age = age;
-    }
-
-    public String getEmail() {
-        return email;
-    }
-
-    public void setEmail(String email) {
-        this.email = email;
-    }
-
     public String getDepartment() {
         return department;
     }
@@ -74,5 +56,12 @@ public class StudentEntity {
     public void setDepartment(String department) {
         this.department = department;
     }
-    
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
 }
