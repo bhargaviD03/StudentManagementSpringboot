@@ -26,8 +26,8 @@ public class Studentcontroller {
         return service.getAllStudents();
     }
 
-    @GetMapping("/id")
-    public List<Studententity> studentId(){
-        return service.getStudentById();
+    @GetMapping("/id/{id}")
+    public Studententity studentId(@PathVariable String id){
+        return service.getStudentById(id);
     }
 }

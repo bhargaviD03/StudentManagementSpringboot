@@ -8,6 +8,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
+import java.util.Optional;
 
 @Service
 public class Studentservice {
@@ -31,8 +32,8 @@ public class Studentservice {
         return repository.findAll();
     }
 
-    public List<Studententity> getStudentById(){
-        return repository.findAllById();
+    public Studententity getStudentById(String id){
+        return repository.findStudententityById(id).orElse(null);
     }
 
 }

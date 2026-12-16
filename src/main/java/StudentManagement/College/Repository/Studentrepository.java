@@ -10,5 +10,5 @@ import java.util.Optional;
 
 @Repository
 public interface Studentrepository extends JpaRepository<Studententity,Integer> {
-    Optional<Studententity> findById(String id);
+    Optional<Studententity> findStudententityById(String id);
 }
