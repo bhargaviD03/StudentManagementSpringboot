@@ -10,6 +10,13 @@ public class Studentdto {
     public Studentdto() {
     }
 
+    public Studentdto(String id, String name, String department, String password) {
+        this.id = id;
+        this.name = name;
+        this.department = department;
+        this.password = password;
+    }
+
     public Studentdto(int serialno, String id, String name, String department, String password) {
         this.serialno = serialno;
         this.id = id;
