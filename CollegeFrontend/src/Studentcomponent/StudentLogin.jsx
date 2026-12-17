@@ -9,7 +9,7 @@ export default function StudentLogin() {
     const loginhandler = async (e) => {
         e.preventDefault();
         try {
-            const response = await axios.post('https://7mbm5127-8080.inc1.devtunnels.ms/admin/login', {
+            const response = await axios.post('', {
                 studentid,
                 studentpassword
             });

@@ -53,7 +53,7 @@ export default function StudentRegister() {
         placeholder="Department"
         onChange={(e) => setdepartment(e.target.value)}
       />
-      <button type="submit" onClick={registerhandler}>Register</button>
+      <button type="submit">Register</button>
     </form>
   )
 }

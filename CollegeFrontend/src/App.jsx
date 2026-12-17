@@ -1,13 +1,12 @@
 import './App.css'
 import StudentRegister from './Studentcomponent/StudentRegister'
-
+import { Routes, Route} from 'react-router-dom'
 function App() {
  
   return (
-    <>
-       <StudentRegister />
-      {/*<StudentLogin />*/}
-    </>
+      <Routes>
+        <Route path="/" element={<StudentRegister />} />
+      </Routes>
   )
 }
 
