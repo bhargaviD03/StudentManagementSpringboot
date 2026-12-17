@@ -19,7 +19,7 @@ export default function StudentRegister() {
                 department
             });
             console.log(response.data);
-            const result = await response.data;
+            const result = response.data;
             alert(result.message);
         } catch (error) {
             console.error('Error registering student:', error);
