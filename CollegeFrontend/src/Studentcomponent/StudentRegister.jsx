@@ -11,13 +11,15 @@ export default function StudentRegister() {
     const registerhandler = async (e) => {
 
         e.preventDefault();
+
+        const inputData = {
+            id,
+            name,
+            password,
+            department
+        };
         try {
-            const response = await axios.post('http://localhost:8080/api/register', {
-                id,
-                name,
-                password,
-                department
-            });
+            const response = await axios.post('http://localhost:8080/api/register', inputData);
             console.log(response.data);
             const result =await response.data;
             alert(result.message);
