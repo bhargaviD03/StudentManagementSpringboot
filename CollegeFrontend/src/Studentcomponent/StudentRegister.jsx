@@ -2,6 +2,7 @@ import React from 'react'
 import { useState } from 'react';
 import './StudentRegister.css';
 import axios from 'axios';
+
 export default function StudentRegister() {
     const [id, setid] = useState("");
     const[name,setname]=useState("");
@@ -52,7 +53,7 @@ export default function StudentRegister() {
         placeholder="Department"
         onChange={(e) => setdepartment(e.target.value)}
       />
-      <button type="submit">Register</button>
+      <button type="submit" onClick={registerhandler}>Register</button>
     </form>
   )
 }
