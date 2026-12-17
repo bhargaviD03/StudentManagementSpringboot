@@ -23,7 +23,11 @@ export default function StudentRegister() {
             const response = await axios.post('http://localhost:8080/api/register', inputData);
             console.log(response.data);
             const result =await response.data;
-            alert(result.message);
+            if(result=="Student Registered Successfully"){
+                alert("Registration successful");
+            } else {
+                alert(result.message);
+            }
         } catch (error) {
             console.error('Error registering student:', error);
             alert('Error registering student. Please try again.');
