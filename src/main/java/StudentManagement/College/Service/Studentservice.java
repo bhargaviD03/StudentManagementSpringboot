@@ -29,11 +29,23 @@ public class Studentservice {
     }
 
     public List<Studententity> getAllStudents(){
+
         return repository.findAll();
     }
 
     public Studententity getStudentById(String id){
+
         return repository.findStudententityById(id).orElse(null);
     }
 
+    public String LoginLogic(Studentdto dto){
+        Studententity login = repository.findStudententityById(dto.getId()).orElse(null);
+        if(login == null){
+            return "Student Id not found";
+        }if(login.getPassword().equals(dto.getPassword())){
+            return "Login Successful";
+        }else{
+            return "Invalid Password";
+        }
+    }
 }

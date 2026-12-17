@@ -18,6 +18,7 @@ public class Studentcontroller {
     private Studentservice service;
     @PostMapping("/register")
     public String postRegisterLogic(@RequestBody Studentdto dto){
+
         return service.RegisterLogic(dto);
     }
 
@@ -27,7 +28,12 @@ public class Studentcontroller {
     }
 
     @GetMapping("/id/{id}")
-    public Studententity studentId(@PathVariable String id){
+    public Studententity studentId(@PathVariable String id) {
         return service.getStudentById(id);
     }
-}
+        @PostMapping("/login")
+        public String postLogin(@RequestBody Studentdto dto){
+            return service.LoginLogic(dto);
+        }
+    }
+

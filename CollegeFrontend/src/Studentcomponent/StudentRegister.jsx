@@ -2,7 +2,7 @@ import React from 'react'
 import { useState } from 'react';
 import './StudentRegister.css';
 import axios from 'axios';
-
+import {Link} from 'react-router-dom'
 export default function StudentRegister() {
     const [id, setid] = useState("");
     const[name,setname]=useState("");
@@ -58,6 +58,10 @@ export default function StudentRegister() {
         onChange={(e) => setdepartment(e.target.value)}
       />
       <button type="submit">Register</button>
+            <p>Already have an Account?</p>
+            <Link to="/" className="signin-btn">
+                Sign In
+            </Link>
     </form>
   )
 }

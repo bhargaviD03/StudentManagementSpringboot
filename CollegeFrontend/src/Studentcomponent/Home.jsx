@@ -1,0 +1,11 @@
+import React from 'react'
+import './Home.css'
+export default function home() {
+  return (
+    <div>
+      <h1>Welcome to the Home Page</h1>
+    </div>
+  )
+}
+
+
